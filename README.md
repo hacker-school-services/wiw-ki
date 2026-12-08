@@ -1,4 +1,6 @@
-# WAS IST WAS Wissenschaften easy: Künstliche Intelligenz
+# Schlau, schlauer, KI? So funktioniert KI
+
+Aus der Reihe WAS IST WAS Wissenschaften easy.
 
 Die Colab-Notizbücher zu den Programmierseiten des Buchs. Klicke auf einen Link, dann öffnet sich das Notizbuch in Google Colab.
 
